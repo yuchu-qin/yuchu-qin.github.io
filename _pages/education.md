@@ -13,8 +13,8 @@ author_profile: true
 - 01/2024 – 04/2024: **Lecturer** and **tutor** of the Matlab Sessions of Professional Development and Transferrable Skills (66 undergraduates at the [University of Huddersfield](https://www.hud.ac.uk/)).
 
 ### Postgraduate Teaching
-- 09/2025 – 12/2025: **Tutor** of the Practical Sessions of Data Mining (116 postgraduates at the [University of Huddersfield](https://www.hud.ac.uk/)).
-- 09/2023 – 12/2023: **Tutor** of the Practical Sessions of Data Mining (203 postgraduates at the [University of Huddersfield](https://www.hud.ac.uk/)).
+- 09/2025 – 12/2025: **Tutor** of Data Mining (116 postgraduates at the [University of Huddersfield](https://www.hud.ac.uk/)).
+- 09/2023 – 12/2023: **Tutor** of Data Mining (203 postgraduates at the [University of Huddersfield](https://www.hud.ac.uk/)).
 
 ### Postgraduate Supervision
 - 10/2024 – 10/2028: **Main supervisor** of Ms Boqing Ge, a PhD student at the [University of Huddersfield](https://www.hud.ac.uk/), on Artificial Intelligence-Driven Specification System for Surface Metrology.
